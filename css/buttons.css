@@ -1,5 +1,5 @@
 /* ==========================================================
-   RIZO-MD  |  Clean button system  (v1)
+   USMAN-MD  |  Clean button system  (v1)
    Sab buttons ek jaisa: Primary / Secondary / Icon / Tab / Danger / Link
    Yeh file sab se aakhir mein load hoti hai, isliye purane styles
    ko override karti hai. Rang badalne ho to sirf neeche ke --bt-* badlo.
@@ -202,15 +202,15 @@ html[data-theme]:not(#z):not(#zz):not(#zzz) body :is(.tile,#number,.chip b,.ld-p
 html[data-theme]:not(#z):not(#zz):not(#zzz) body *:not(svg):not(svg *):not(.hx):not(.hx *){
   text-shadow:none!important;-webkit-text-stroke:0!important;font-synthesis:none;
 }
-html[data-theme]:not(#z):not(#zz):not(#zzz) body :is(.rizo,.rizo b,.brand-mini b,.ld-name,.hx-h,.hx-h span,.big,.tag,.hx-tag,.chip b,.footer b,.hub-t b,.cm-head h2,.logo-text h1,.slogan):not(.hx *){
+html[data-theme]:not(#z):not(#zz):not(#zzz) body :is(.USMAN,.USMAN b,.brand-mini b,.ld-name,.hx-h,.hx-h span,.big,.tag,.hx-tag,.chip b,.footer b,.hub-t b,.cm-head h2,.logo-text h1,.slogan):not(.hx *){
   filter:none!important;transform:none;
 }
 /* 2) gradient-clip wale text ko solid rang: yehi jagged dikhta tha */
-html[data-theme]:not(#z):not(#zz):not(#zzz) body :is(.rizo,.brand-mini b,.ld-name,.hx-h,.hx-h span,.big,.tag,.hx-tag,.chip b,.footer b,.hub-t b,.cm-head h2,.logo-text h1,.slogan):not(.hx *){
+html[data-theme]:not(#z):not(#zz):not(#zzz) body :is(.USMAN,.brand-mini b,.ld-name,.hx-h,.hx-h span,.big,.tag,.hx-tag,.chip b,.footer b,.hub-t b,.cm-head h2,.logo-text h1,.slogan):not(.hx *){
   background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;
   -webkit-text-fill-color:currentColor!important;color:var(--bt-ink)!important;
 }
-html[data-theme]:not(#z):not(#zz):not(#zzz) body :is(.rizo b,.hx-h .hw,.hub-t i):not(.hx *){
+html[data-theme]:not(#z):not(#zz):not(#zzz) body :is(.USMAN b,.hx-h .hw,.hub-t i):not(.hx *){
   background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;
   -webkit-text-fill-color:#ff8a4c!important;color:#ff8a4c!important;
 }
@@ -220,7 +220,7 @@ html[data-theme]:not(#z):not(#zz):not(#zzz) body :is(.tag,.hx-tag,.slogan,.big,.
   text-transform:none!important;letter-spacing:.2px!important;
 }
 /* 4) halke weights aur aaram wali line-height */
-html[data-theme]:not(#z):not(#zz):not(#zzz) body :is(h1,h2,h3,.big,.hx-h,.ld-name,.rizo,.footer b,.brand-mini b):not(.hx *){font-weight:600!important}
+html[data-theme]:not(#z):not(#zz):not(#zzz) body :is(h1,h2,h3,.big,.hx-h,.ld-name,.USMAN,.footer b,.brand-mini b):not(.hx *){font-weight:600!important}
 html[data-theme]:not(#z):not(#zz):not(#zzz) body :is(p,li,small,.num-top small,.about p,.howto li,.faq li,.waiting,.srv-note):not(.hx *){line-height:1.65!important;font-weight:500}
 html[data-theme]:not(#z):not(#zz):not(#zz) body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 

@@ -1,7 +1,7 @@
 {
   "id": "/",
-  "name": "USMAN MD Pairing Portal",
-  "short_name": "USMAN MD",
+  "name": "USMAN X MD MD Pairing Portal",
+  "short_name": "USMAN X MD MD",
   "description": "USMAN-MD WhatsApp Bot: server chunein aur pair code se apna WhatsApp connect karein.",
   "start_url": "/?source=pwa",
   "scope": "/",

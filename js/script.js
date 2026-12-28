@@ -789,7 +789,7 @@ r.addEventListener('scroll',function(){if(!q)q=requestAnimationFrame(up)},{passi
 })();
 
 ;(function(){
-  /* ================= RIZO-MD MUSIC PLAYER =================
+  /* ================= USMAN-MD MUSIC PLAYER =================
      Gaane js/music.js file se aate hain (wahin links add/badlo). */
   var CFG=window.RIZO_MUSIC||{};
   var ARTIST=CFG.artist||'USMAN';

@@ -1,5 +1,5 @@
 /* =====================================================================
-   RIZO-MD  -  MUSIC LINKS  (music.js)
+   USMAN-MD  -  MUSIC LINKS  (music.js)
    Player ke saare gaane yahin se aate hain. Naya gaana add karne ke liye
    neeche songs list me ek line barhao:
 

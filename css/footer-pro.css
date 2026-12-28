@@ -1,4 +1,4 @@
-/* RIZO-MD — premium glass footer (dark + light) */
+/* USMAN-MD — premium glass footer (dark + light) */
 html:not(#a):not(#b) body .wrap>.ft{grid-column:1/-1}
 html:not(#a):not(#b) body .ft{
   --ft-bd:rgba(143,169,201,.26);--ft-bg:linear-gradient(160deg,rgba(24,36,62,.78),rgba(10,16,30,.86));

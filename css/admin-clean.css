@@ -1,4 +1,4 @@
-/* RIZO-MD admin — clean look (sabse last load hota hai; purani css ko override karta hai) */
+/* USMAN-MD admin — clean look (sabse last load hota hai; purani css ko override karta hai) */
 :root{--bg:#0e1a2d;--ink:#eaf0fb;--dim:#8fa4c4;--muted:#b4c3dc;--line:rgba(255,255,255,.08);--g1:#5b9cf0;--green:#34d399;--red:#f87185;
 --card:#152540;--sh:0 1px 2px rgba(0,0,0,.25);--inset:#0f1d34;--inset-sh:none;--chipb:#0f1d34;--s2:#1a2d4c;
 --btn:#3b82f6;--btn-sh:none;--r:16px;--ease:cubic-bezier(.2,.8,.2,1)}

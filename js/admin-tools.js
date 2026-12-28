@@ -119,7 +119,7 @@ async function copyLogs(){
 }
 function downloadLogs(){
   const t=currentLogText();if(!t)return toast('Download ke liye log nahi');
-  download(new Blob([t],{type:'text/plain'}),`rizo-logs-${stamp()}.txt`);
+  download(new Blob([t],{type:'text/plain'}),`USMAN-logs-${stamp()}.txt`);
 }
 
 /* ---------- settings backup / restore ---------- */
@@ -127,7 +127,7 @@ async function exportSettings(){
   try{
     const s=await api('settings');
     const out={};KEYS.forEach(k=>{if(k in s)out[k]=s[k]});
-    download(new Blob([JSON.stringify(out,null,2)],{type:'application/json'}),`rizo-settings-${stamp()}.json`);
+    download(new Blob([JSON.stringify(out,null,2)],{type:'application/json'}),`USMAN-settings-${stamp()}.json`);
     toast('✅ Settings export ho gayi');
   }catch(e){toast('⚠️ '+e.message)}
 }

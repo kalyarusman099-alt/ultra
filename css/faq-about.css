@@ -1,4 +1,4 @@
-/* "What is RIZO-MD?" — upar wali FAQ pill jaisa: + dabao to neeche khulta hai (sabse last load hota hai) */
+/* "What is USMAN-MD?" — upar wali FAQ pill jaisa: + dabao to neeche khulta hai (sabse last load hota hai) */
 html[data-theme]:not(#a):not(#b):not(#c) body .faq-about .fa-body{padding:12px 2px 6px;text-align:center;animation:faIn .28s ease both}
 @keyframes faIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
 html[data-theme]:not(#a):not(#b):not(#c) body .faq-about summary{text-align:left}

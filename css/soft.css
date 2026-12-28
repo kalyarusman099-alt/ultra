@@ -1,4 +1,4 @@
-/* ===== RIZO-MD • Soft Navy 3D theme (loads after style.css) ===== */
+/* ===== USMAN-MD • Soft Navy 3D theme (loads after style.css) ===== */
 html:not(#a):not(#b){--f-bg:#1b3558;--f-tile:#2a4a78;--f-deep:rgba(8,20,45,.45);--f-ink:#f3f7ff;--f-dim:#a9bddb;--f-hi:rgba(255,255,255,.14);--f-sh:rgba(4,12,30,.6);--f-on:#3d72bd;--f-onink:#fff;--f-gold:#9cc4ff;--fur:none;--fur2:none;--fl:none;--text:#f3f7ff;--muted:#bccbe3;--dim:#a9bddb;--line:rgba(255,255,255,.10);--g1:#6aa6f0;--g2:#3d72bd;--g3:#2c5596;--card-bg:linear-gradient(150deg,#2f5183 0%,#25446f 55%,#203b63 100%);--card-sh:0 28px 44px -18px rgba(3,10,28,.75),0 8px 14px -6px rgba(3,10,28,.45),inset 0 1px 0 rgba(255,255,255,.14),inset 0 -2px 6px rgba(0,0,0,.18);--glass:var(--card-bg)}
 html:not(#a):not(#b)[data-theme=light]{--f-bg:#dbe6f6;--f-tile:#e9f0fb;--f-ink:#16294a;--f-dim:#52688d;--f-hi:rgba(255,255,255,.9);--f-sh:rgba(40,70,120,.3);--f-gold:#2d5aa6;--text:#16294a;--muted:#40567c;--dim:#52688d;--line:rgba(30,60,110,.14);--g1:#4a86d8;--g2:#2f64b3;--card-bg:linear-gradient(150deg,#f4f8fe,#e1ebf9);--card-sh:0 24px 40px -20px rgba(40,70,120,.5),inset 0 1px 0 #fff;--glass:var(--card-bg)}
 
@@ -395,7 +395,7 @@ html[data-theme=light] body .sv-card,html[data-theme=light] body .cut,html[data-
 html[data-theme=light] body .about,html[data-theme=light] body .faq,html[data-theme=light] body .feat{animation:lpFade .5s ease both}
 @media (prefers-reduced-motion:reduce){html[data-theme=light] body *{animation:none!important}}
 
-/* ===== Hero card: shorter, new RIZO MD logo + tagline ===== */
+/* ===== Hero card: shorter, new USMAN MD logo + tagline ===== */
 html:not(#a):not(#b):not(#c):not(#d):not(#e) body .hx{margin:2px 0 10px!important}
 html:not(#a):not(#b):not(#c):not(#d):not(#e) body .hx-in{padding:11px 14px 10px!important}
 html:not(#a):not(#b):not(#c):not(#d):not(#e) body .hx-tag{font-size:10.5px!important;letter-spacing:.22em!important}
@@ -407,7 +407,7 @@ html:not(#a):not(#b):not(#c):not(#d):not(#e) body .hx-in .chip{padding:5px 4px!i
 html:not(#a):not(#b):not(#c):not(#d):not(#e) body .hx-in .chip b{font-size:15px!important}
 html:not(#a):not(#b):not(#c):not(#d):not(#e) body .hx-in .chip span{font-size:9.5px!important}
 
-/* brand: RIZO [MD] on one line */
+/* brand: USMAN [MD] on one line */
 html:not(#a):not(#b):not(#c):not(#d):not(#e) body .hx-brand{flex-direction:row!important;flex-wrap:wrap!important;align-items:center!important;column-gap:8px!important;row-gap:4px!important;line-height:1!important}
 html:not(#a):not(#b):not(#c):not(#d):not(#e) body .hx-a,
 html:not(#a):not(#b):not(#c):not(#d):not(#e) body .hx-m{font-family:'Orbitron','Titillium Web',sans-serif!important;font-style:normal!important;font-weight:900!important;letter-spacing:.04em!important}
@@ -459,7 +459,7 @@ html[data-theme=light]:not(#a):not(#b):not(#c):not(#d):not(#e) body .hx-h .hl2{
 }
 html[data-theme=light]:not(#a):not(#b):not(#c):not(#d):not(#e) body .hx-h .hl1{color:#1b2f6b}
 
-/* RIZO MD logo */
+/* USMAN MD logo */
 .hx-brand.hx-logo{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-width:0;flex:1 1 auto}
 .hx-brand.hx-logo picture{display:block;width:100%;max-width:260px}
 .hx-brand.hx-logo img{display:block;width:100%;height:auto;filter:drop-shadow(0 4px 14px rgba(255,40,40,.45))}

@@ -1,4 +1,4 @@
-# RIZO-BOT
+# USMAN-BOT
 
 ## Admin panel — `/admin`
 - Page: `https://<tumhari-site>/admin` (login = bot ka `RIZO_PANEL_TOKEN`)

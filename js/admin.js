@@ -69,7 +69,7 @@ async function doLogin(){
   token=$('tok').value.trim();$('err').textContent='';
   demo=token===DEMO_TOKEN;
   try{
-    const s=demo?{servers:[{id:0,host:'demo.rizo-md.app'}]}:await fetch('/api/proxy?what=servers').then(r=>r.json());if(s.error)throw new Error(s.error);
+    const s=demo?{servers:[{id:0,host:'demo.USMAN-md.app'}]}:await fetch('/api/proxy?what=servers').then(r=>r.json());if(s.error)throw new Error(s.error);
     builtin=s.servers||[];buildSrv();if(!$('srv').options.length)throw new Error('Koi server nahi — servers.json / BOT_URLS set karo');
     $('tabs').innerHTML=TABS.map(([k,l,i])=>`<button class="tab" type="button" data-tab="${k}"><i>${i}</i>${l}</button>`).join('');
     await loadAll();ss.set('pt',token);

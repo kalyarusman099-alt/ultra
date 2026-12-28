@@ -1,4 +1,4 @@
-/* RIZO MD | CREATE OWN BOT : isi page par login */
+/* USMAN MD | CREATE OWN BOT : isi page par login */
 (function(){
   var $=function(i){return document.getElementById(i)}, CFG=window.RIZO_AUTH||{}, SK='aman_auth', KEY='aman_bot_settings';
   var orig=window.RIZO_SETTINGS, linked=null, mySlug='', B=document.body, msg=$('gMsg'), signup=true, sess=null;
@@ -40,16 +40,16 @@
     var md={};if(f){try{md.bot=JSON.parse((f.settings&&f.settings.stringValue)||'{}')}catch(_){}md.slug=(f.slug&&f.slug.stringValue)||''}
     sess.user.user_metadata=md;save();return sess}).catch(function(){return sess})}
   function view(mode,login){
-    B.classList.remove('mode-rizo','mode-own','view-login','view-profile');B.classList.add('mode-'+mode);if(login) B.classList.add('view-login');
+    B.classList.remove('mode-USMAN','mode-own','view-login','view-profile');B.classList.add('mode-'+mode);if(login) B.classList.add('view-login');
     window.RIZO_SETTINGS=mode==='own'&&!login?orig:function(){return linked||{}};
     var own=mode==='own';
-    var op=document.querySelector('.op-pill');if(op) op.dataset.on=own?'own':'rizo';
+    var op=document.querySelector('.op-pill');if(op) op.dataset.on=own?'own':'USMAN';
     var bs=$('botSettings'),pl=document.querySelector('.op-pill'),nb=$('numBox');
     if(bs&&pl&&nb) (own&&!login?($('profBox')||pl):nb).insertAdjacentElement('afterend',bs);
     $('pRizo').classList.toggle('on',!own);$('pOwn').classList.toggle('on',own);
     $('pRizo').setAttribute('aria-selected',String(!own));$('pOwn').setAttribute('aria-selected',String(own));
   }
-  function showLogin(){view('own',true);say(CFG.demo?'Demo login: demo@rizo.md / demo123':(ready?'':'Login abhi available nahi hai. Thori der baad try karo.'),!!CFG.demo)}
+  function showLogin(){view('own',true);say(CFG.demo?'Demo login: demo@USMAN.md / demo123':(ready?'':'Login abhi available nahi hai. Thori der baad try karo.'),!!CFG.demo)}
   function fill(s){
     if(!s) return;
     var m={bsName:'name',bsPrefix:'prefix',bsMode:'mode',bsEmoji:'emoji',bsImg:'image',bsMusic:'music',bsFooter:'footer',bsChannel:'channel'};
@@ -65,9 +65,9 @@
     fill(s.user&&s.user.user_metadata&&s.user.user_metadata.bot);
     view('own',false);pic();
   }
-  function out(){sess=null;mySlug='';try{localStorage.removeItem(SK)}catch(_){} view('rizo',false)}
+  function out(){sess=null;mySlug='';try{localStorage.removeItem(SK)}catch(_){} view('USMAN',false)}
 
-  $('pRizo').onclick=function(){view('rizo',false)};
+  $('pRizo').onclick=function(){view('USMAN',false)};
   $('pOwn').onclick=function(){
     if(sess&&sess.demo&&CFG.demo) return enter(sess);
     if(!(sess&&sess.access_token)) return showLogin();
@@ -151,7 +151,7 @@
   }});
   $('gGo').onclick=function(){
     var em=$('gMail').value.trim(), pw=$('gPass').value;
-    if(CFG.demo&&em.toLowerCase()==='demo@rizo.md'&&pw==='demo123') return enter({demo:true,user:{email:'demo@rizo.md',user_metadata:{}}});
+    if(CFG.demo&&em.toLowerCase()==='demo@USMAN.md'&&pw==='demo123') return enter({demo:true,user:{email:'demo@USMAN.md',user_metadata:{}}});
     if(!ready) return say('Login abhi setup nahi hua (auth-config.js).');
     if(!/^\S+@\S+\.\S+$/.test(em)) return say('Sahi email likho.');
     if(pw.length<6) return say('Password kam az kam 6 characters ka ho.');
@@ -203,9 +203,9 @@
       var raw=null;try{raw=f&&f.settings&&JSON.parse(f.settings.stringValue)}catch(_){}
       var s=cleanLinked(raw),bn=$('lkBanner');
       if(s){linked=s;bn.textContent='🔗 '+(s.name||qu)+' ka pairing link. Server chuno, number do aur code lo.'}
-      else bn.textContent='Ye link nahi mila. Neeche normal RIZO MD pairing chal rahi hai.';
+      else bn.textContent='Ye link nahi mila. Neeche normal USMAN MD pairing chal rahi hai.';
       bn.classList.add('show');
     }).catch(function(){});
 
-  view('rizo',false); /* site khulte hi RIZO MD */
+  view('USMAN',false); /* site khulte hi USMAN MD */
 })();

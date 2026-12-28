@@ -1,7 +1,7 @@
-/* RIZO-MD service worker
+/* USMAN-MD service worker
    Update dene par neeche wala VERSION badal dein (jaise v2), purana cache khud saaf ho jata hai. */
-const VERSION = 'v127';
-const CACHE = 'rizo-md-' + VERSION;
+const VERSION = 'v128';
+const CACHE = 'USMAN-md-' + VERSION;
 const CORE = [
   '/', '/css/style.css', '/css/soft.css', '/css/paircode.css', '/css/player.css', '/css/ownbot.css', '/css/buttons.css', '/css/nav-sticky.css?v=3', '/css/dev-quote.css?v=4', '/css/faq-about.css?v=1', '/css/login-pro.css?v=2', '/css/switch-pro.css?v=1', '/css/footer-pro.css?v=1', '/js/ownbot.js', '/js/auth-config.js', '/js/script.js', '/js/music.js', '/js/dv-fit.js?v=1', '/manifest.webmanifest', '/images/logo.webp', '/images/logo.png', '/images/icon-192.png', '/images/favicon.png'
 ];
@@ -17,7 +17,7 @@ self.addEventListener('install', e => {
 self.addEventListener('activate', e => {
   e.waitUntil(
     caches.keys()
-      .then(keys => Promise.all(keys.filter(k => (k.startsWith('rizo-md-') || k.startsWith('aman-md-')) && k !== CACHE).map(k => caches.delete(k))))
+      .then(keys => Promise.all(keys.filter(k => (k.startsWith('USMAN-md-') || k.startsWith('aman-md-')) && k !== CACHE).map(k => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });

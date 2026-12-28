@@ -1,4 +1,4 @@
-/* RIZO-MD music player - neon glass style (matches main page: cyan / violet / pink) */
+/* USMAN-MD music player - neon glass style (matches main page: cyan / violet / pink) */
 html:not(#a) body .mp{position:relative;width:100%;max-width:292px;height:64px;margin:8px auto 14px;text-align:left;color:#fff;-webkit-tap-highlight-color:transparent;
   --mp-a:#7fd6ff;--mp-b:#8a7bff;--mp-c:#ff8ad8}
 .mp *{box-sizing:border-box}
